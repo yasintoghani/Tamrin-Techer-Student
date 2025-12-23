@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="School/School.csproj" />
+  <Project Path="Tamrin Techer , Student/Event Code.csproj" />
+  <Project Path="Teacher/Teacher.csproj" />
+</Solution>
